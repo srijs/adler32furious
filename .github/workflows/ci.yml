@@ -80,7 +80,7 @@ jobs:
           key: ${{ matrix.name }}
       - name: Set up SDE
         if: matrix.sde
-        uses: petarpetrovt/setup-sde@v6.0
+        uses: petarpetrovt/setup-sde@v7.0
       # The tests run on the libraries of libc6-amd64-cross, never the
       # runner's own. The runner image installs Ubuntu's amd64v3 packages,
       # whose glibc assumes AVX2, so under a CPU without it (Nehalem) the
