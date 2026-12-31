@@ -32,14 +32,14 @@ Throughput in GiB/s on 1 MiB of data:
 
 | CPU | Implementation used | adler32furious | [simd-adler32] | [adler2] |
 | --- | --- | ---: | ---: | ---: |
-| Intel Sapphire Rapids | AVX-512 VNNI, 512-bit | **100.9** | 41.0 | 9.6 |
-| AMD Zen 4 | AVX-512 VNNI, 512-bit | **83.8** | 50.0 | 10.8 |
-| Intel Ice Lake | AVX-512 VNNI, 256-bit | **64.9** | 29.6 | 8.7 |
+| Intel Sapphire Rapids | AVX-512 VNNI, 512-bit | **143.5** | 42.5 | 9.5 |
+| AMD Zen 4 | AVX-512 VNNI, 512-bit | **88.8** | 49.8 | 10.8 |
+| Intel Ice Lake | AVX-512 VNNI, 256-bit | **63.2** | 29.0 | 8.7 |
 | Apple M4 | NEON with dot product | **93.5** | 41.5 | 7.5 |
-| AMD Zen 3 | AVX2 | **51.0** | 45.7 | 10.0 |
+| AMD Zen 3 | AVX2 | **49.1** | 45.8 | 10.1 |
 
-On these CPUs that is 1.1× (Zen 3, where both crates use AVX2) to 2.5×
-(Sapphire Rapids) the speed of simd-adler32, and 5–13× the speed of adler2.
+On these CPUs that is 1.1× (Zen 3, where both crates use AVX2) to 3.4×
+(Sapphire Rapids) the speed of simd-adler32, and 5–15× the speed of adler2.
 
 By input size, on an Apple M4:
 
